@@ -16,10 +16,9 @@
 
 </div>
 
-I build **local AI agent workflows** on Linux — skills, sub-agents,
-commands, and MCP for OpenCode — alongside Rust, Dart/Flutter,
-and web applications. This profile is also a **work portfolio**,
-**community contribution space**, and **open archive** of my work.
+I build **local AI agent workflows** on Linux. My OpenCode projects combine
+skills, agents, commands, and MCP servers. I also build desktop tools in Rust,
+mobile apps in Dart and Flutter, and web applications.
 
 ```yaml
 focus:
@@ -42,15 +41,17 @@ contact: open issue / pull request in related repo
 
 | Repo | Summary |
 |---|---|
-| [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | Skills, agents, commands, MCP & plugins OpenCode + permissioned installer for agents |
-| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Coffee bean ripeness classification from photo: YOLO26n-seg segmentation + RGB/HSV/CIELAB color analysis |
+| [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | OpenCode skills, agents, commands, MCP servers, and plugins with installation instructions that require user approval. |
+| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Classifies coffee cherry ripeness from photos using YOLO26n-seg and RGB, HSV, and CIELAB color analysis. |
 
 ## OpenCode Toolkit
 
 [![Stars](https://img.shields.io/github/stars/Candra261105/opencode-toolkit?style=flat-square)](https://github.com/Candra261105/opencode-toolkit/stargazers)
 [![License: MIT](https://img.shields.io/github/license/Candra261105/opencode-toolkit?style=flat-square)](https://github.com/Candra261105/opencode-toolkit/blob/main/LICENSE)
 
-Curated skills (own work + third-party **fully licensed with attribution**), agents, commands, MCP servers, and plugin documentation — designed so AI agents install them only with your permission, preceded by backup, without overwriting your configuration arbitrarily. Details and usage: [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit).
+The toolkit combines my own skills with licensed third-party contributions and credits their authors. The installation guide asks agents to show you the proposed changes, get your approval, and back up your configuration before installing anything.
+
+Browse the catalog and installation guide: [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit).
 
 <div align="center">
   <picture>
@@ -62,5 +63,5 @@ Curated skills (own work + third-party **fully licensed with attribution**), age
 ---
 
 <div align="center">
-  <sub>Continuously updated as new projects are published · Contact me: GitHub issues / pull request in related repo</sub>
+  <sub>To get in touch, open an issue or pull request in the relevant repository.</sub>
 </div>
